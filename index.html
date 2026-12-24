@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurelia Estates — Curated Real Estate Advisory, Bhopal (Concept Demo)</title>
+  <meta name="description" content="Original concept redesign for a modern Bhopal real estate advisory showcasing residential plots, luxury duplexes, apartments, farmlands, and commercial spaces." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Honest Concept Banner -->
+  <div class="concept-strip" role="region" aria-label="Concept demo notice">
+    <span class="concept-dot" aria-hidden="true"></span>
+    <span><strong>Concept Redesign Demo</strong> — Fictional brand &amp; illustrative listings. Ready to customize for your agency in 60 seconds.</span>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Aurelia Estates Home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-text">
+          <span class="brand-name" data-bind="brandName">Aurelia</span>
+          <span class="brand-sub" data-bind="brandTag">ESTATES · BHOPAL</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#categories">Categories</a>
+        <a href="#listings">Listings</a>
+        <a href="#calculator">EMI Tool</a>
+        <a href="#process">Process</a>
+        <a href="#guides">Guides</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">Schedule Visit</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <div class="nav-mobile" id="navMobile" aria-hidden="true">
+      <a href="#categories">Categories</a>
+      <a href="#listings">Listings</a>
+      <a href="#calculator">EMI Calculator</a>
+      <a href="#process">Our Process</a>
+      <a href="#guides">Market Guides</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="btn btn-primary">Schedule a Private Visit</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="./assets/hero-villa.jpg" alt="" id="heroImg" />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="eyebrow eyebrow-light">Bhopal Property Advisory · Concept Portfolio</div>
+        <h1 class="hero-title">
+          Find land, villas &amp; investments<br />
+          <em>built for lasting value.</em>
+        </h1>
+        <p class="hero-subtitle">
+          Verified guidance across Kolar Road, Bawadia Kalan, Katara Hills, Hoshangabad Road, and Ratibad—from clear-title plots to contemporary duplex homes.
+        </p>
+
+        <!-- Quick Hero Search Filter Bar -->
+        <form class="hero-search" id="heroSearchForm" aria-label="Quick property search">
+          <div class="search-field">
+            <label for="heroCategory">Property Type</label>
+            <select id="heroCategory">
+              <option value="all">All Categories</option>
+              <option value="plots">Residential Plots</option>
+              <option value="duplex">Duplex &amp; Villas</option>
+              <option value="apartments">Apartments</option>
+              <option value="farmland">Farmhouses &amp; Land</option>
+              <option value="commercial">Commercial</option>
+            </select>
+          </div>
+          <div class="search-divider" aria-hidden="true"></div>
+          <div class="search-field">
+            <label for="heroLocality">Locality</label>
+            <select id="heroLocality">
+              <option value="all">All Corridors</option>
+              <option value="Kolar Road">Kolar Road</option>
+              <option value="Bawadia Kalan">Bawadia Kalan</option>
+              <option value="Katara Hills">Katara Hills</option>
+              <option value="Hoshangabad Road">Hoshangabad Road</option>
+              <option value="Ratibad">Ratibad / Neelbad</option>
+              <option value="Salaiya">Salaiya / Misrod</option>
+            </select>
+          </div>
+          <div class="search-divider" aria-hidden="true"></div>
+          <div class="search-field">
+            <label for="heroBudget">Max Budget</label>
+            <select id="heroBudget">
+              <option value="9999">Any Budget</option>
+              <option value="40">Up to ₹40 Lakhs</option>
+              <option value="75">Up to ₹75 Lakhs</option>
+              <option value="125">Up to ₹1.25 Cr</option>
+              <option value="250">Up to ₹2.5 Cr</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-brass search-submit">
+            Explore Properties
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </form>
+
+        <!-- Clean Trust Metrics -->
+        <div class="hero-metrics">
+          <div class="metric">
+            <span class="metric-value">RERA</span>
+            <span class="metric-label">First-check screening</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">TNCP</span>
+            <span class="metric-label">Layout approval review</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">6</span>
+            <span class="metric-label">Key Bhopal corridors</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">24h</span>
+            <span class="metric-label">Guided site-visit scheduling</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">Curated Portfolio</div>
+            <h2 class="section-title">From family homes to <em>land investments</em></h2>
+          </div>
+          <p class="section-copy">
+            Select a property class to filter our concept catalog. Every listing includes clear specifications, locality notes, and an instant inquiry workflow.
+          </p>
+        </div>
+
+        <div class="category-grid">
+          <button class="category-card reveal" type="button" data-filter-category="plots">
+            <img src="./assets/plotted-colony.jpg" alt="Gated plotted residential community" loading="lazy" />
+            <div class="category-overlay">
+              <span class="category-count">Plots &amp; Townships</span>
+              <h3>Residential Plots</h3>
+              <p>Gated layouts with wide roads, clear titles &amp; long-term appreciation.</p>
+              <span class="category-cta">Filter Plots →</span>
+            </div>
+          </button>
+
+          <button class="category-card reveal" type="button" data-filter-category="duplex">
+            <img src="./assets/hero-villa.jpg" alt="Contemporary Indian villa exterior at dusk" loading="lazy" />
+            <div class="category-overlay">
+              <span class="category-count">3 &amp; 4 BHK Homes</span>
+              <h3>Duplexes &amp; Villas</h3>
+              <p>Independent living with private terraces, parking &amp; secure campuses.</p>
+              <span class="category-cta">Filter Villas →</span>
+            </div>
+          </button>
+
+          <button class="category-card reveal" type="button" data-filter-category="apartments">
+            <img src="./assets/apartment.jpg" alt="Modern boutique apartment building" loading="lazy" />
+            <div class="category-overlay">
+              <span class="category-count">Ready &amp; Under-Construction</span>
+              <h3>Premium Apartments</h3>
+              <p>Thoughtfully planned 2, 3 &amp; 4 BHK residences near top schools &amp; hubs.</p>
+              <span class="category-cta">Filter Apartments →</span>
+            </div>
+          </button>
+
+          <button class="category-card reveal" type="button" data-filter-category="farmland">
+            <img src="./assets/farmhouse.jpg" alt="Serene weekend farmhouse pavilion" loading="lazy" />
+            <div class="category-overlay">
+              <span class="category-count">Weekend &amp; Growth Plays</span>
+              <h3>Farmhouses &amp; Retreats</h3>
+              <p>Green estates around Ratibad, Neelbad &amp; highway corridors.</p>
+              <span class="category-cta">Filter Farmhouses →</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Listings Catalog -->
+    <section class="section section-alt" id="listings">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">Illustrative Concept Catalog</div>
+            <h2 class="section-title">Featured Bhopal <em>opportunities</em></h2>
+          </div>
+          <p class="section-copy">
+            All listings below are <strong>fictional concept samples</strong> demonstrating how interactive filtering, detail modals, and WhatsApp lead routing work for a real agency.
+          </p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="filter-bar reveal">
+          <div class="filter-tabs" role="tablist" aria-label="Filter by category">
+            <button class="tab-btn active" type="button" data-tab="all">All</button>
+            <button class="tab-btn" type="button" data-tab="plots">Plots</button>
+            <button class="tab-btn" type="button" data-tab="duplex">Duplex &amp; Villas</button>
+            <button class="tab-btn" type="button" data-tab="apartments">Apartments</button>
+            <button class="tab-btn" type="button" data-tab="farmland">Farmhouses</button>
+            <button class="tab-btn" type="button" data-tab="commercial">Commercial</button>
+          </div>
+
+          <div class="filter-controls">
+            <input type="search" id="searchInput" class="input" placeholder="Search title, area, feature…" aria-label="Search properties" />
+            <select id="localityFilter" class="input" aria-label="Filter by locality">
+              <option value="all">All Localities</option>
+              <option value="Kolar Road">Kolar Road</option>
+              <option value="Bawadia Kalan">Bawadia Kalan</option>
+              <option value="Katara Hills">Katara Hills</option>
+              <option value="Hoshangabad Road">Hoshangabad Road</option>
+              <option value="Ratibad">Ratibad / Neelbad</option>
+              <option value="Salaiya">Salaiya / Misrod</option>
+            </select>
+            <select id="budgetFilter" class="input" aria-label="Filter by budget">
+              <option value="9999">Any Budget</option>
+              <option value="40">Up to ₹40 L</option>
+              <option value="75">Up to ₹75 L</option>
+              <option value="125">Up to ₹1.25 Cr</option>
+              <option value="250">Up to ₹2.5 Cr</option>
+            </select>
+            <button type="button" class="btn btn-ghost btn-sm" id="resetFilters">Reset</button>
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <span id="resultsCount">Showing 5 concept listings</span>
+          <span class="badge-note">All prices &amp; units are fictional demos</span>
+        </div>
+
+        <div class="listings-grid" id="listingsGrid"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <h3>No matching concept properties</h3>
+          <p>Try widening your budget or clearing the locality filter.</p>
+          <button type="button" class="btn btn-primary btn-sm" id="emptyReset">Show All Listings</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive EMI & Investment Calculator -->
+    <section class="section" id="calculator">
+      <div class="container">
+        <div class="calc-layout reveal">
+          <div class="calc-intro">
+            <div class="eyebrow">Financial Clarity</div>
+            <h2 class="section-title">Home loan &amp; <em>EMI estimator</em></h2>
+            <p class="section-copy">
+              Give serious buyers instant clarity before they pick up the phone. Adjust property price, down payment, rate, and tenure to preview estimated monthly commitments.
+            </p>
+
+            <div class="calc-visual-card">
+              <img src="./assets/commercial.jpg" alt="Contemporary stone and glass commercial boulevard concept" loading="lazy" />
+              <div class="calc-visual-caption">Illustrative architectural visualization · Concept showcase</div>
+            </div>
+          </div>
+
+          <div class="calc-panel">
+            <div class="slider-group">
+              <div class="slider-header">
+                <label for="calcPrice">Property Price</label>
+                <span class="slider-value" id="calcPriceVal">₹75.00 L</span>
+              </div>
+              <input type="range" id="calcPrice" min="15" max="300" step="5" value="75" />
+              <div class="slider-ticks"><span>₹15 L</span><span>₹1.5 Cr</span><span>₹3 Cr</span></div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-header">
+                <label for="calcDown">Down Payment</label>
+                <span class="slider-value" id="calcDownVal">20% (₹15.00 L)</span>
+              </div>
+              <input type="range" id="calcDown" min="10" max="60" step="5" value="20" />
+              <div class="slider-ticks"><span>10%</span><span>35%</span><span>60%</span></div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-header">
+                <label for="calcRate">Interest Rate (p.a.)</label>
+                <span class="slider-value" id="calcRateVal">8.75%</span>
+              </div>
+              <input type="range" id="calcRate" min="7" max="12" step="0.05" value="8.75" />
+              <div class="slider-ticks"><span>7%</span><span>9.5%</span><span>12%</span></div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-header">
+                <label for="calcYears">Loan Tenure</label>
+                <span class="slider-value" id="calcYearsVal">20 Years</span>
+              </div>
+              <input type="range" id="calcYears" min="5" max="30" step="1" value="20" />
+              <div class="slider-ticks"><span>5 yrs</span><span>18 yrs</span><span>30 yrs</span></div>
+            </div>
+
+            <div class="calc-output">
+              <div class="emi-hero">
+                <span class="emi-label">Estimated Monthly EMI</span>
+                <span class="emi-amount" id="emiMonthly">₹53,023</span>
+              </div>
+
+              <div class="emi-bar" aria-hidden="true">
+                <div class="emi-bar-principal" id="emiBarPrincipal"></div>
+                <div class="emi-bar-interest" id="emiBarInterest"></div>
+              </div>
+
+              <div class="emi-breakdown">
+                <div>
+                  <span class="dot dot-principal"></span>
+                  <span>Loan Principal</span>
+                  <strong id="emiPrincipal">₹60.00 L</strong>
+                </div>
+                <div>
+                  <span class="dot dot-interest"></span>
+                  <span>Total Interest</span>
+                  <strong id="emiInterest">₹67.26 L</strong>
+                </div>
+                <div>
+                  <span class="dot dot-total"></span>
+                  <span>Total Payable</span>
+                  <strong id="emiTotal">₹1.27 Cr</strong>
+                </div>
+              </div>
+              <p class="calc-disclaimer">Indicative calculation only. Actual bank rates, processing fees, stamp duty &amp; registry charges vary.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dark Editorial Process & Values -->
+    <section class="section section-dark" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow eyebrow-light">How We Work</div>
+            <h2 class="section-title">Transparent advisory, <em>zero guesswork.</em></h2>
+          </div>
+          <p class="section-copy section-copy-light">
+            Replacing chaotic broker WhatsApp forwards with a calm, structured buying experience built around legal verification and clear documentation.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card reveal">
+            <span class="process-num">01</span>
+            <h3>Brief &amp; Corridor Match</h3>
+            <p>We map your budget, family commute, and investment horizon to the 2–3 Bhopal micro-markets that actually fit—no irrelevant listings.</p>
+          </article>
+
+          <article class="process-card reveal">
+            <span class="process-num">02</span>
+            <h3>Document &amp; Title Screening</h3>
+            <p>Every shortlisted asset undergoes upfront review for MP RERA status, TNCP layout approval, diversion clarity, and bank-loan eligibility.</p>
+          </article>
+
+          <article class="process-card reveal">
+            <span class="process-num">03</span>
+            <h3>Curated Site Visit</h3>
+            <p>Walk properties with side-by-side price benchmarks, approach-road checks, and honest trade-offs—not high-pressure sales scripts.</p>
+          </article>
+
+          <article class="process-card reveal">
+            <span class="process-num">04</span>
+            <h3>Negotiation to Registry</h3>
+            <p>Clear cost-sheet breakdown covering PLC, GST, maintenance, stamp duty, and registry coordination through handover.</p>
+          </article>
+        </div>
+
+        <div class="dark-cta-strip reveal">
+          <div>
+            <h3>Want this site customized for your Bhopal agency or project?</h3>
+            <p>Single-config branding, real listings, custom 3D renders, and Reels integration ready to deploy.</p>
+          </div>
+          <a href="#contact" class="btn btn-brass">Request Customization</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Market Guides / Insights -->
+    <section class="section" id="guides">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">Buyer Intelligence</div>
+            <h2 class="section-title">Practical guides to <em>Bhopal real estate</em></h2>
+          </div>
+          <p class="section-copy">
+            SEO-ready editorial articles help local buyers find your agency organically on Google—instead of paying aggregator portals for every lead.
+          </p>
+        </div>
+
+        <div class="guides-grid" id="guidesGrid"></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro reveal">
+          <div class="eyebrow">Common Questions</div>
+          <h2 class="section-title">Clear answers before <em>you visit.</em></h2>
+          <p class="section-copy">
+            Have a specific question about plots, loans, diversion, or site visits? Explore our quick checklist or send a direct inquiry below.
+          </p>
+        </div>
+
+        <div class="faq-list reveal" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- Contact / Consultation -->
+    <section class="section" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-info reveal">
+          <div class="eyebrow">Private Consultation</div>
+          <h2 class="section-title">Book a site visit or <em>callback.</em></h2>
+          <p class="section-copy">
+            Submit your preferences to generate an instant consultation request. <em>(Demo mode: no data is sent to any external server—clicking send previews your message and offers a WhatsApp-ready draft.)</em>
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-item">
+              <span class="contact-label">Advisory Office (Sample)</span>
+              <strong data-bind="address">Suite 402, Kolar–Bawadia Corridor, Bhopal, MP</strong>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Phone / WhatsApp (Placeholder)</span>
+              <strong data-bind="phoneDisplay">+91 00000 00000</strong>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Email (Placeholder)</span>
+              <strong data-bind="email">hello@aurelia-concept.example</strong>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="fName">Full Name *</label>
+              <input type="text" id="fName" class="input" placeholder="e.g. Rohan Sharma" required />
+            </div>
+            <div class="form-field">
+              <label for="fPhone">Phone / WhatsApp *</label>
+              <input type="tel" id="fPhone" class="input" placeholder="e.g. +91 98XXXXXXXX" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="fInterest">Interested In</label>
+              <input type="text" id="fInterest" class="input" placeholder="e.g. Plot, 3 BHK Duplex" />
+            </div>
+            <div class="form-field">
+              <label for="fBudget">Target Budget</label>
+              <select id="fBudget" class="input">
+                <option value="₹25L – ₹45L">₹25L – ₹45L</option>
+                <option value="₹45L – ₹80L" selected>₹45L – ₹80L</option>
+                <option value="₹80L – ₹1.5 Cr">₹80L – ₹1.5 Cr</option>
+                <option value="₹1.5 Cr+">₹1.5 Cr+</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="fMessage">Notes / Preferred Area</label>
+            <textarea id="fMessage" class="input" rows="3" placeholder="Preferred locality, timeline, or visit slot…"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Prepare Site-Visit Inquiry</button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          <div id="formActions" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">A</span>
+          <span class="brand-text">
+            <span class="brand-name" data-bind="brandName">Aurelia</span>
+            <span class="brand-sub" data-bind="brandTag">ESTATES · BHOPAL</span>
+          </span>
+        </div>
+        <p class="footer-copy">
+          Modern real estate web concept designed for Bhopal builders, brokers, and land developers—combining clear legal positioning, instant EMI tools, and frictionless inquiry flows.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="#categories">Categories</a>
+        <a href="#listings">Concept Listings</a>
+        <a href="#calculator">EMI Calculator</a>
+        <a href="#guides">Market Guides</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Corridors</h4>
+        <a href="#listings" data-footer-loc="Kolar Road">Kolar Road</a>
+        <a href="#listings" data-footer-loc="Bawadia Kalan">Bawadia Kalan</a>
+        <a href="#listings" data-footer-loc="Katara Hills">Katara Hills</a>
+        <a href="#listings" data-footer-loc="Ratibad">Ratibad / Neelbad</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Concept Disclosure</h4>
+        <p class="footer-note">
+          <strong>Aurelia Estates</strong> is a fictional demonstration brand created as spec portfolio work. All listings, prices, contact placeholders, and imagery are illustrative only—not real offers for sale.
+        </p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 Concept Portfolio Demo · Original Design &amp; Code</span>
+      <span>Built for instant re-branding via <code>SITE_CONFIG</code></span>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Demo Pill -->
+  <a href="#contact" class="wa-float" id="waFloat" aria-label="Open inquiry consultation">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.96L0 24l6.31-1.66a11.84 11.84 0 0 0 5.75 1.47h.01c6.55 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.43zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.23-.37a9.85 9.85 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.9-9.89 9.9zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37s-1.04 1.02-1.04 2.48 1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+    <span>Book Visit</span>
+  </a>
+
+  <!-- Property Detail Modal -->
+  <div class="modal-backdrop" id="propertyModal" role="dialog" aria-modal="true" aria-labelledby="propModalTitle" hidden>
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close modal">×</button>
+      <div class="modal-media">
+        <img id="propModalImg" src="" alt="" />
+        <span class="badge-pill modal-badge" id="propModalTag">CONCEPT</span>
+      </div>
+      <div class="modal-body">
+        <div class="eyebrow" id="propModalCorridor"></div>
+        <h3 class="modal-title" id="propModalTitle"></h3>
+        <div class="modal-price" id="propModalPrice"></div>
+        <p class="modal-desc" id="propModalDesc"></p>
+
+        <div class="modal-specs" id="propModalSpecs"></div>
+
+        <h4 class="modal-subhead">Key Highlights</h4>
+        <ul class="modal-list" id="propModalHighlights"></ul>
+
+        <p class="modal-disclaimer">Illustrative fictional concept listing for demonstration only.</p>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary" id="propModalVisit">Book Site Visit</button>
+          <a href="#contact" class="btn btn-outline" id="propModalWhatsApp" target="_blank" rel="noopener">WhatsApp Draft</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Guide Reader Modal -->
+  <div class="modal-backdrop" id="guideModal" role="dialog" aria-modal="true" aria-labelledby="guideModalTitle" hidden>
+    <div class="modal-card modal-card-narrow">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close modal">×</button>
+      <div class="modal-body">
+        <div class="eyebrow" id="guideModalMeta"></div>
+        <h3 class="modal-title" id="guideModalTitle"></h3>
+        <div class="guide-content" id="guideModalContent"></div>
+        <div class="modal-actions">
+          <a href="#contact" class="btn btn-primary" data-close-modal>Talk to an Advisor</a>
+          <button type="button" class="btn btn-outline" data-close-modal>Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
